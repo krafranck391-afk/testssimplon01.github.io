@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>A propos de moi</title>
+        <link rel="stylesheet" href="style2.css"/>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+<!------------------------------------------------------- Javascript ----------------------------------------------------------->
+<script language="javascript">
+function marqueelike() {
+$('.messagedefilant').each(function() {
+    var texte = $(this).html();
+    $(this).html('<div><span>' + texte + '</span><span>' + texte + '</span></div>');
+  });
+}
+$(window).on('load', function() {
+  marqueelike();
+});
+</script>
+    </head>
+<body>
+     <header>
+        <h1 id="kkfa">Kra Kouakou Franck Arnaud</h1>
+       <div class="conteneur">
+            <div class="messagedefilant">
+             <b>Tout est possible à celui qui croit !</b><i> -MARC 9V23- </i>&nbsp;
+            </div>
+        </div>
+    </header>
+    <div id="div1">
+        <img  class="img" src="IMG-20250603-WA0054.jpg" title="Kra Franck">
+        <p class="link">0768095128 / 0153815831<br><img src="CT.png" title="contact"></p>
+        <p class="link">krafranck391@gmail.com<br><img src="MAIL.png" title="mail"></p>
+        <p class="link">Koumassi, CI<br><img src="MAP.png" title="lieu"></p>
+    </div>
+    <div>
+        <section id="sec3">
+           <h1 id="sec4">À propos de moi</h1>
+           <div class="depliant">
+                <h3 id="sec5">Ma petite histoire</h3>
+                <p class="p">Je suis Monsieur Kra Kouakou Franck Arnaud, aîné d’une famille de cinq enfants, étudiant et prédicateur de l’Évangile. 
+                    J’ai découvert l’informatique en classe de CM1 et, depuis lors, je ne rêve que d’une chose 
+                    : devenir informaticien, et plus précisément développeur. Mon objectif est de bâtir, plus tard, ma propre entreprise informatique.
+                </p>
+</p>
+            </div>
+            <div class="depliant">
+                <h3 id="sec6">Parcours</h3>
+                <p class="p">J’ai effectué la majeure partie de mes études primaires dans la ville de Divo.
+                    Cependant, j’ai dû les terminer à Bouaké suite à l’affectation de mon père ;
+                    c'est là que j'ai fait ma classe de CM2 et obtenu, en 2010, mon CEPE dans une école privée chrétienne. 
+                    Par la suite, j'ai décroché mon BEPC en 2014 au collège Obama de Bouaké,
+                    puis mon Baccalauréat série D en 2019 au collège Tesla de la même ville.
+                    Après l'obtention de mon baccalauréat, 
+                    j’ai été orienté en EPSS à l’Université Nangui Abrogoua d’Abobo-Adjamé, où j'ai étudié durant deux ans.</p>
+            </div>
+            <div class="depliant">
+                <h3 id="sec7">Centre d'intéret</h3>
+                <p class="p">Je m’intéresse énormément à la religion ainsi qu’à la science, particulièrement dans le domaine des TIC.
+                    Je me passionne également pour le sport, la lecture et le cinéma. En ce qui concerne les livres et les films,
+                    je n’ai pas de préférence particulière ; je suis ouvert à tous les genres.</p>
+            <div>
+        </section>
+    </div>
+   
+<footer id="footer">
+        <p class="p3">Suivez moi sur mes caneaux</p>
+            <div class="KF"><a href="https://www.facebook.com/share/1BygNJVfSU/"><img src="FB.png" title="Facebook"></a></div>
+            <div class="KF"><a href="https://www.instagram.com/arnaud_kra?igsh=MXJyaDNqaHdicHQyOQ=="><img src="ISTG.png" title="Instagram"></a></div>
+            <div class="KF"><a href="https://wa.me/qr/ZULCSAFAJTNHL1"><img src="WHP.png" title="WhatsApp"></a></div>
+        <p class="p4"><a href="mailto:krafranck391@gmail.com">Envois moi un mail</a></p>
+    </footer>
+</body>
+</html>

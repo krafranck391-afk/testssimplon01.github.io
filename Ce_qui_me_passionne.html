@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Ce qui me passionne</title>
+        <link rel="stylesheet" href="style2.css"/>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+<!------------------------------------------------------- Javascript ----------------------------------------------------------->
+<script language="javascript">
+function marqueelike() {
+$('.messagedefilant').each(function() {
+    var texte = $(this).html();
+    $(this).html('<div><span>' + texte + '</span><span>' + texte + '</span></div>');
+  });
+}
+$(window).on('load', function() {
+  marqueelike();
+});
+</script>
+    </head>
+<body>
+     <header>
+        <h1 id="kkfa">Kra Kouakou Franck Arnaud</h1>
+       <div class="conteneur">
+            <div class="messagedefilant">
+             <b>Tout est possible à celui qui croit !</b><i> -MARC 9V23- </i>&nbsp;
+        </div>
+    </header>
+    <div id="div1">
+        <img class="img" src="IMG-20250603-WA0054.jpg" title="Kra Franck">
+        <p class="link">0768095128 / 0153815831<br><img src="CT.png" title="contact"></p>
+        <p class="link">krafranck391@gmail.com<br><img src="MAIL.png" title="mail"></p>
+        <p class="link">krafranck391@gmail.com<br><img src="MAIL.png" title="mail"></p>
+    </div>
+    <div>
+        <section id="section">
+           <h1 id="sec4">Ce qui me passionne</h1>
+                <p class="p">J’aime énormément apprendre et découvrir de nouvelles choses. Ainsi, chaque fois que j’en ai l’opportunité, 
+                    je m’applique afin de donner le meilleur de moi-même.
+                    J’apprécie également la musique, particulièrement la musique chrétienne, couramment appelée Gospel ;
+                    c’est un style qui m’inspire énormément. J’aime aussi la danse, même si ce n’est pas mon fort.
+                    Enfin, je pratique régulièrement le sport, notamment le basketball et la course d’endurance.</p>
+        </section>
+    </div>
+   
+<footer id="footer">
+        <p class="p3">Suivez moi sur mes caneaux</p>
+            <div class="KF"><a href="https://www.facebook.com/share/1BygNJVfSU/"><img src="FB.png" title="Facebook"></a></div>
+            <div class="KF"><a href="https://www.instagram.com/arnaud_kra?igsh=MXJyaDNqaHdicHQyOQ=="><img src="ISTG.png" title="Instagram"></a></div>
+            <div class="KF"><a href="https://wa.me/qr/ZULCSAFAJTNHL1"><img src="WHP.png" title="WhatsApp"></a></div>
+        <p class="p4"><a href="mailto:krafranck391@gmail.com">Envois moi un mail</a></p>
+    </footer>
+</body>
+</html>
